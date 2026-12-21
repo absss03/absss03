@@ -39,14 +39,14 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
 
 - <img src="assets/icons/bot.png" width="16" height="16" align="absmiddle" alt="" /> **Base actual:** robótica autónoma (**ROS 2**, **Gazebo**, **RViz**, **micro-ROS**) y sistemas embebidos de bajo nivel (**ESP32**, **FreeRTOS**, **C/C++**).
 - <img src="assets/icons/cpu.png" width="16" height="16" align="absmiddle" alt="" /> **Hardware digital:** diseño en **Verilog** y **VHDL**, y formación en verificación funcional con **SystemVerilog** y **UVM**.
-- <img src="assets/icons/compass.png" width="16" height="16" align="absmiddle" alt="" /> **Hacia dónde voy:** profundizar en **electrónica**, **mecánica** y **diseño 3D/CAD**, junto con **Rust**, **STM32 / RP2350**, **Edge AI** y **Physical AI**, para participar en la fabricación, integración, puesta a punto y puesta en marcha de robots y dispositivos reales.
+- <img src="assets/icons/compass.png" width="16" height="16" align="absmiddle" alt="" /> **Hacia dónde voy:** profundizar en **electrónica**, **mecánica** y **diseño 3D/CAD**, junto con la programacion de sofrware embebido, **Edge AI** y **Physical AI**, para participar en la fabricación, integración, puesta a punto y puesta en marcha de robots y dispositivos embebidos reales.
 - <img src="assets/icons/target.png" width="16" height="16" align="absmiddle" alt="" /> **Lo que me mueve:** estar cerca del producto final y ver los proyectos materializados en algo tangible.
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/roadmap-night.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/roadmap-day.png" />
-    <img width="100%" src="assets/roadmap-night.png" alt="Del silicio al mundo real — notas post-it" />
+    <img width="100%" src="assets/roadmap-night.png" alt="Del silicio al mundo real - notas post-it" />
   </picture>
 </div>
 
@@ -76,7 +76,7 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
       <ul>
         <li>Modelado de procesos de ingeniería complejos con notación <b>BPMN</b>.</li>
         <li>Desarrollo de aplicaciones internas en <b>Python</b> para necesidades técnicas específicas.</li>
-        <li>Investigación en <b>automatización de diseño CAD mecánico</b> asistida por IA.</li>
+        <li>Tareas de <b> modelado 3D/CAD </b> optimizado con herramientas de IA.</li>
       </ul>
     </td>
     <td valign="top" width="33%">
@@ -85,7 +85,6 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
       <ul>
         <li>Formación en sistemas embebidos, acondicionamiento de señales y teoría de control (UTN FRC).</li>
         <li>Simulaciones de navegación autónoma integrando sensores y actuadores en <b>ROS 2</b>, Gazebo y RViz.</li>
-        <li>Formación continua en verificación funcional de hardware (<b>SystemVerilog / UVM</b>).</li>
       </ul>
     </td>
     <td valign="top" width="33%">
