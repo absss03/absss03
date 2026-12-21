@@ -19,13 +19,13 @@
 
 <!-- Quick contact & profile badges -->
 <a href="https://www.linkedin.com/in/abigail-barbieri">
-  <img src="https://img.shields.io/badge/LinkedIn-1e3a5f?style=flat-square" alt="LinkedIn" />
+  <img height="24" src="https://img.shields.io/badge/LinkedIn-1e3a5f?style=flat-square" alt="LinkedIn" />
 </a>
 <a href="mailto:barbieriabigailok@gmail.com">
-  <img src="https://img.shields.io/badge/Email-barbieriabigailok%40gmail.com-b84a1f?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  <img height="24" src="https://img.shields.io/badge/Email-barbieriabigailok%40gmail.com-b84a1f?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Bariloche%2C%20Argentina-0f1c33?style=flat-square" alt="Location" />
-<img src="https://img.shields.io/badge/Ingl%C3%A9s-C2%20(Cambridge)-2e6152?style=flat-square" alt="English C2" />
+<img height="24" src="https://bit.ly/icom-badge" alt="UNRN - Ingeniería en Computación" />
+
 
 </div>
 
