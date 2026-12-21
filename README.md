@@ -18,7 +18,7 @@
 <br/>
 
 <!-- Quick contact & profile badges -->
-<a href="https://www.linkedin.com/in/abigailbarbieri">
+<a href="https://www.linkedin.com/in/abigail-barbieri">
   <img src="https://img.shields.io/badge/LinkedIn-1e3a5f?style=flat-square" alt="LinkedIn" />
 </a>
 <a href="mailto:barbieriabigailok@gmail.com">
@@ -68,10 +68,10 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
 
 ### <img src="assets/icons/briefcase.png" width="20" height="20" align="absmiddle" alt="" /> &nbsp;Experiencia y recorrido
 
-<table>
+<table width="100%">
   <tr>
-    <td valign="top" width="50%">
-      <img src="assets/icons/satellite.png" width="16" height="16" align="absmiddle" alt="" /> <strong>INVAP</strong><br/>
+    <td valign="top" width="33%">
+      <img src="assets/icons/satellite.png" width="16" height="16" align="absmiddle" alt="" /> <strong> INVAP</strong><br/>
       <sub>Pasante de Ingeniería en Computación · <i>Jul 2025 – Presente</i></sub>
       <ul>
         <li>Modelado de procesos de ingeniería complejos con notación <b>BPMN</b>.</li>
@@ -79,8 +79,8 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
         <li>Investigación en <b>automatización de diseño CAD mecánico</b> asistida por IA.</li>
       </ul>
     </td>
-    <td valign="top" width="50%">
-      <img src="assets/icons/bot.png" width="16" height="16" align="absmiddle" alt="" /> <strong>Fundación Fulgor</strong><br/>
+    <td valign="top" width="33%">
+      <img src="assets/icons/bot.png" width="16" height="16" align="absmiddle" alt="" /> <strong> Fundación Fulgor</strong><br/>
       <sub>Becaria de Grado en Robótica · <i>May 2025 – Presente</i></sub>
       <ul>
         <li>Formación en sistemas embebidos, acondicionamiento de señales y teoría de control (UTN FRC).</li>
@@ -88,18 +88,8 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
         <li>Formación continua en verificación funcional de hardware (<b>SystemVerilog / UVM</b>).</li>
       </ul>
     </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <img src="assets/icons/rocket.png" width="16" height="16" align="absmiddle" alt="" /> <strong>Desafío CANSAT 2026 (UNRN)</strong><br/>
-      <sub>Taller práctico de microsatélites · <i>Actualidad</i></sub>
-      <ul>
-        <li>Participación activa en el diseño, manufactura y ensamblaje de un microsatélite.</li>
-        <li>Formación teórico-práctica en cohetería amateur, construcción y ensayos.</li>
-      </ul>
-    </td>
-    <td valign="top" width="50%">
-      <img src="assets/icons/wrench.png" width="16" height="16" align="absmiddle" alt="" /> <strong>Docencia &amp; Soporte Técnico</strong><br/>
+    <td valign="top" width="33%">
+      <img src="assets/icons/wrench.png" width="16" height="16" align="absmiddle" alt="" /> <strong> Docencia &amp; Soporte Técnico</strong><br/>
       <sub>Esc. Técnica Los Andes · Devekids · Mexicano Café</sub>
       <ul>
         <li>Clases prácticas de programación (<b>C</b>, Python) y proyectos con <b>Arduino</b> y Tinkercad.</li>
@@ -177,31 +167,21 @@ Busco construir un perfil de ingeniería **multidisciplinario y "todo terreno"**
 
 <br/>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="38%">
-        <img src="koi/koi.gif" width="210" alt="Mi koi diario" /><br/>
-        <sub>Mi koi <i>asagi</i> diario — generado vía GitHub Actions</sub>
-      </td>
-      <td valign="middle" width="62%">
-        <h4><img src="assets/icons/leaf.png" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Ahora mismo estoy profundizando en...</h4>
-        <ul>
-          <li><b>Physical AI &amp; Edge AI:</b> llevar modelos livianos al borde e integrarlos con sensores y actuadores reales.</li>
-          <li><b>Embebidos modernos:</b> consolidar <b>Rust</b>, <b>STM32</b> y <b>RP2350</b> junto a ESP32 / FreeRTOS.</li>
-          <li><b>Electrónica, mecánica y diseño 3D/CAD:</b> pasar del esquemático y la pieza impresa al robot ensamblado.</li>
-          <li><b>Verificación digital:</b> <b>SystemVerilog</b> y metodología <b>UVM</b>.</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</div>
+<img align="left" src="koi/koi.gif" width="210" alt="Mi koi diario" />
+<h4><img src="assets/icons/leaf.png" width="18" height="18" align="absmiddle" alt="" /> &nbsp;Ahora mismo estoy profundizando en...</h4>
+<ul>
+  <li><b>Physical AI &amp; Edge AI:</b> llevar modelos livianos a microcontroladores e integrarlos con sensores y actuadores reales.</li>
+  <li><b>Embebidos modernos:</b> consolidar <b>Rust</b>, <b>STM32</b> y <b>RP2350</b> junto a ESP32 / FreeRTOS.</li>
+  <li><b>Electrónica, mecánica y diseño 3D/CAD:</b> pasar del esquemático y la pieza impresa al robot ensamblado.</li>
+  <li><b>Verificación digital:</b> <b>SystemVerilog</b> y metodología <b>UVM</b>.</li>
+</ul>
+<br clear="left"/>
 
 <br/>
 
 <!-- Matching day / night pixel art autumn footer -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-night.png" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-day.png" />
-  <img width="100%" src="assets/footer-night.png" alt="Autumn treeline pixel art footer" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-night.gif" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/footer-day.gif" />
+  <img width="100%" src="assets/footer-night.gif" alt="Autumn treeline pixel art footer" />
 </picture>
